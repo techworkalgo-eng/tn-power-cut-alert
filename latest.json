@@ -1,1747 +1,7 @@
 {
-  "last_updated": "2026-12-03T07:48:04+0530",
+  "last_updated": "2026-12-12T07:04:52+0530",
   "data_valid_through": "2026-12-31",
   "outages": [
-    {
-      "date": "2026-12-03",
-      "town": "Bynapally",
-      "substation": "BYNAPALLY 33/11 KV SS",
-      "feeder": "BYNAPALLY 33/11 KV SS",
-      "location_text": "Kallukuruki, melpatti,samnthamalai, SamathuvapSamanthamalai, Kundarapally,Billanakuppam, veerojipally, Nedumaruthi, Naranikuppam, KodipallyVengatapuram, bynapally, Thanapaturam, Seelepally,Guddapally.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "East",
-      "substation": "UDAYAPATTY 110 KV",
-      "feeder": "VALASAIYUR",
-      "location_text": "gundukallur, ramakrishnapuram, valasaiyur, K.M.nagar, ayothiyapattinam, chinnanoor, Theluganoor, mettupatty, thadhanoor, T.Perumapalayam",
-      "work_type": "feeder maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "Metro",
-      "substation": "SENGATHURAI 110 KV SS",
-      "feeder": "SENGATHURAI 110 KV SS",
-      "location_text": "Sengaturai , Kadanpadi , Aero Nagar , Mathiyalakan Nagar",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "Saravanampatty",
-      "substation": "SARAVANAMPATTY 110/22-11 KV",
-      "feeder": "SARAVANAMPATTY 110/22-11 KV",
-      "location_text": "Saravanampatty,AmmanKovil,Chinnavedampatty,Krishnapuram,Sivananthapuram,Vellakinar,Urumandampalayam,G.N.Mill, Subramaniyampalayam,K.N.G.Pudur,Maniyagarampalayam,LakshmiNagar,NachimuthuNagar,Jayapraka",
-      "work_type": "1. To carry out maintenance works of all SS equipments & Pr.Tr.-I oil leakage rectification Works. 2. To carry out tree cutting work and routine maintenance works. 3.To carry out Additional Power Tran",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "South",
-      "substation": "VEERAPANDY 110/22 KV SS",
-      "feeder": "VEERAPANDY 110/22 KV SS",
-      "location_text": "Town, Papparapatty, Vaniyambady, Kadathur, Palampatty",
-      "work_type": "SS and feeder maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "Town",
-      "substation": "SALEM 230 KV SS",
-      "feeder": "SALEM 230 KV SS",
-      "location_text": "Mill, Anathanapatty, Town – I, Town – II, Town – III, Manianoor, Dadagapatty,Dasnaickenpatty, Poolavari, Karattur",
-      "work_type": "SS and feeder maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "Town",
-      "substation": "KITCHIPALAYAM 110/22 KV",
-      "feeder": "KITCHIPALAYAM 110/22 KV",
-      "location_text": "ALC, SNP, Kumaragiri, Town RS, Bazaar, Gugai, GH, Four Roads, Pillukadai, Linemedu",
-      "work_type": "SS and feeder maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-03",
-      "town": "udumalpet",
-      "substation": "UDUMALPET 110 KV",
-      "feeder": "UDUMALPET 110 KV",
-      "location_text": "Udumalai ganthi nagar,Annakudierupu,Neruveethi,Municipalityoffice,Park,Railwaystation,Policequarters, Market,Svpuram,Palappampatty,Myvadi,Kanamanaikanur,Kuralkuttai,Madathur,Malaiyandipattanam,Marulpa",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-04",
-      "town": "Kathirnaickenpalayam",
-      "substation": "KATHIRNAICKENPALAYAM SS",
-      "feeder": "KATHIRNAICKENPALAYAM SS",
-      "location_text": "Kathirnaickenpalayam,Rakkipalayam,Kumarapuram,Naasimanaickenpalyam,,Bombay Nagar,TeachersColony,GaneshNagar,Sri Ram Nagar,Thoppampatty",
-      "work_type": "1. To carry out maintenance works of all SS equipments, Yard cleaning work, Bolt & Nuts tightness checking. 2. To carry out tree cutting work and routine maintenance works.",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-04",
-      "town": "Metro",
-      "substation": "KALLIMADAI",
-      "feeder": "KALLIMADAI",
-      "location_text": "Kamaraj road,Balan Nagar,Sarkarai Chettiar Nagar, Hope college to Civil Aero, V.R.puram, N.K. Palayam, Krishnapuram, Housing Unit, Singanallur, Ondipudur,G.V.Residency, Masakkalipalayam, Uppilipalayam",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-04",
-      "town": "udumalpet",
-      "substation": "PALAPPAMPATTY 110 KV",
-      "feeder": "PALAPPAMPATTY 110 KV",
-      "location_text": "Udumalai,G.Nagar,Annakudierupu,Neruveethi,Municipalityoffice,Park,Railwaystation,Policequarters,Market,Svpuram,Palappampatty,Myvadi,Kanamanaikanur,Kuralkuttai,Madathur,M.N.pattanam,Marulpatti,P.Kulam,",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Achalpuram",
-      "substation": "ACHALPURAM 110/33-11 KV SS",
-      "feeder": "ACHALPURAM 110/33-11 KV SS",
-      "location_text": "A.K.Chathram,Mahendirapalli,Madhanam,Palaiyar,Water Works,Thulsendrapuram,Thandavankulam,Vellamanal",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Alangulam",
-      "substation": "ALANGULAM 110 KV",
-      "feeder": "ALANGULAM 110 KV",
-      "location_text": "Alangulam - Sankaramoorthpatti, Kalavasal, Kallamnaickenpatti, Kottaipatti, Chellampatti, Karisalkulam, Thombakulam, Sivalingapuram, Narikulam, Konkankulam and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Anaicut",
-      "substation": "ANAICUT 110 KV",
-      "feeder": "ANAICUT 110 KV",
-      "location_text": "Anaicut,Unai Vaniyambadi, Reddiyur,Appukkal,Vaazhapandal,Alleri Hills,Unai, Unai Pallathur,Unai Mottur, Beemanathapuram,Kannigapuram,Narayanapuram,Eripudur,Ganganallore,Kannigapuram, Tharvazhi, Gudisa",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Annanji",
-      "substation": "ANNANJI 110/22 KV SS",
-      "feeder": "ANNANJI 110/22 KV SS",
-      "location_text": "Araipadithevanpatty, Sivaji Nagar, Karuvelnaykanpatti and its surrounding areas",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Arasur",
-      "substation": "ARASUR 33/11 KV",
-      "feeder": "ARASUR 33/11 KV",
-      "location_text": "Mathiravellur,Waterwoks,Thirumullaivasal,M R M , Agani,Perambur",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Aruppukottai",
-      "substation": "ARUPPUKKOTTAI 110 KV",
-      "feeder": "ARUPPUKKOTTAI 110 KV",
-      "location_text": "Aruppukottai - AjeesNagar, Devatex, meenambikai Nagar, Vasantham nagar, Railway feeder road and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Bagalur",
-      "substation": "BAGALUR 110/33-11",
-      "feeder": "BAGALUR 110/33-11",
-      "location_text": "Bagalur, Jeemangalam, Uliyalam, Nallur, Belathur, Dhinnapally, Soodapuram, Alasapaly, B.Mudhuganapally, Deveerapally, Sathiyamangalam, Thummanapally, Baduthepally, Palavanapally, Muthali, Mudhukurukki",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Begepally",
-      "substation": "BEGEPALLY 110/11 KV SS",
-      "feeder": "BEGEPALLY 110/11 KV SS",
-      "location_text": "Uliyalam, chennachandram, chokanathapuram, Nallur, Nallur agaragaram, Himigiri Layout, Avalapalli, Bagoor,Begapalli, KallipalliNallur, Nallur agaragaram, chithnapalli, Kcc nagar, Thillai nagar, Uliyal",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Chinnavarigam",
-      "substation": "CHINNAVARIGAM 110 KV",
-      "feeder": "CHINNAVARIGAM 110 KV",
-      "location_text": "Chinnavarigam, Periyavarigam, Thuthipet,Periyavarigam Tannery Industries,Nariyambut, Chinnavarigam Colony, Omerabad, Panagatoor, Machambut,Alinjikuppam,Paneerkuttai, Sankarapuram,Banderipalli,Ambedhka",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Denkanikottai",
-      "substation": "DENKANIKOTTAI 110/33 KV SS",
-      "feeder": "DENKANIKOTTAI 110/33 KV SS",
-      "location_text": "Denkanikottai, Marasandhiram, Noganoor, Kundhukottai, Andhevenapally, Anchetty, Urigam, Thakkatti, Osatti, Kandaganapally, Balathottanapally, Chettipally, Belur, Marudhanapally, Thandarai, Pennangoor,",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "G.N Patti",
-      "substation": "G.N.PATTY 33 KV",
-      "feeder": "G.N.PATTY 33 KV",
-      "location_text": "G.N.Patti - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Gangarakottai",
-      "substation": "33/11 KV GANGARAKOTAI SS",
-      "feeder": "33/11 KV GANGARAKOTAI SS",
-      "location_text": "Gangarakottai - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "ITCHIPUDHUR",
-      "substation": "110/33-11KV ITCHIPUDUR SS",
-      "feeder": "110/33-11KV ITCHIPUDUR SS",
-      "location_text": "MRF Company,Thanigaipolur,Vadamambakkam and Itchiputhur surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "KARIVEDU",
-      "substation": "33/11 KV UM KARIVEDU SS",
-      "feeder": "33/11 KV UM KARIVEDU SS",
-      "location_text": "Ocheri, Sirukarumbur,Eralacheri, Ayarpadi,Darmanidhi, Vedamangalam, Mamandoor, Perumpulipakkam, Avalur,Sithangi, Sankaranpadi, Kalathur and Karivedu Surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "KARNAMBUT",
-      "substation": "110/33-11 KV KARNAMBUT SS",
-      "feeder": "110/33-11 KV KARNAMBUT SS",
-      "location_text": "Melpadi,Mittoor,Vallimalai,Thiruvalam,Brammapuram,Pootuthakku,Kilminnal, Arapakkam,Perumugai, sevur and Karanambut Surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "KAVERIPAKKAM",
-      "substation": "110/33-11KV KAVERIPAKKAM SS",
-      "feeder": "110/33-11KV KAVERIPAKKAM SS",
-      "location_text": "Alapakkam,Musiri, Bagaveli, Chakkramallur,Vegamangalam, Kalavai, Walaja,Ozhugur, Dharamaneethi and Kaveripakkam surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Lakkiyampatti",
-      "substation": "LAKKIYAMPATTY 110/11 KV SS",
-      "feeder": "LAKKIYAMPATTY 110/11 KV SS",
-      "location_text": "Lakkiyampatti, Barathipuram, Senthilnagar, Oddapatti, Ungaranahalli, Vengattampatti, Theavarasampatti, Errapatti, Nllesanahalli, Palayathanoor, Mathemangalam",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "MUSIRI",
-      "substation": "33/11 KV MUSIRI SS",
-      "feeder": "33/11 KV MUSIRI SS",
-      "location_text": "Musiri, Bagavali, Kuppathamottur and Musiri surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Mallipudhur",
-      "substation": "MALLIPUDUR 33 KV",
-      "feeder": "MALLIPUDUR 33 KV",
-      "location_text": "Malliputhur - Nagapalayam, Mayathevanpatti, Malli Vedurayapuram, Raja Nagar, Siva Nagar and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Mannakudi",
-      "substation": "MANAKKUDI 33/11 KV",
-      "feeder": "MANAKKUDI 33/11 KV",
-      "location_text": "manakkudi,semangalam,Mappadugai,vepangulam",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Mayiladuthurai",
-      "substation": "MAYILADUTHURAI 110/33/11KV",
-      "feeder": "MAYILADUTHURAI 110/33/11KV",
-      "location_text": "Town-I,II,Vadakarai,Manganallur,ANPuram,Waterworks,Town III, Vazhuvoor,Moovalur,Kiliyanur,Koranadu,Myld Urban,Manakudi,Memathur",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Mayiladuthurai",
-      "substation": "Mayiladuthurai Urban 33/11KV",
-      "feeder": "Mayiladuthurai Urban 33/11KV",
-      "location_text": "Dharmapuram,Bazzar,Thiruvilandur,GH",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Memathur",
-      "substation": "Memathur 33/11KV",
-      "feeder": "Memathur 33/11KV",
-      "location_text": "Memathur,Thiruvilaiyattam,Keezhamathur,Aarupathi",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Metro",
-      "substation": "UKKADAM 110 KV",
-      "feeder": "UKKADAM 110 KV",
-      "location_text": "Variety Hall Road, Townhall, Oppanakara Street Area, T.K.Market Area, Selvapuram, Kempatty Colony Area, Karumbukkadai, Athupalayam Area, Ukkadam Area, ,Sungam, Collectrate, Govt.Hospital, Railway Sta",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Morasapally",
-      "substation": "MORASAPALLY",
-      "feeder": "MORASAPALLY",
-      "location_text": "Morasapally,Pudhur,Nanganallore,Cheralapalli,Erthangal",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Mudangiar",
-      "substation": "MUDANGIAR 110 KV",
-      "feeder": "MUDANGIAR 110 KV",
-      "location_text": "Mudangiar - Ayyanarkoil, Malaiyapuram, Rajus College, Thadco Colony, Thendral Nagar, Sammanthapuram, Madasamy Kovil Street, Avarampatti, Railway feeder Road, Madurai Road, Old bus stand, Periya kadai",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "N.Subbiahpuram",
-      "substation": "N.SUBBIAHPURAM 110 KV",
-      "feeder": "N.SUBBIAHPURAM 110 KV",
-      "location_text": "N.Subbaiahpuram - Nalli, Uppathur, Karisalpatti, Elairampannai, Karisalpatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Nariganapuram",
-      "substation": "NARIGANAPURAM 110/33-11 KV SS",
-      "feeder": "NARIGANAPURAM 110/33-11 KV SS",
-      "location_text": "Nariganapuram, Berigai, Athimugam, Chettipally, Narasapally, Pannapally, Siganapally, Nerigam, Kejalankottai, Thanneerkundalapally, Eluvapally, K.N.Thotti, B.S.Thimmasandhiram",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "OZHUGUR",
-      "substation": "33 KV MANNED OZHUGUR SS",
-      "feeder": "33 KV MANNED OZHUGUR SS",
-      "location_text": "Ozhugur, Karadikuppam, Thalangai, G.C.Kuppam, Vangur, Valluvampakkam, Padiyampakkam, Sengadu Mootur and Ozhugur surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "POOTUTHAKKU",
-      "substation": "33 KV UM POOTTUTHAKKU SS",
-      "feeder": "33 KV UM POOTTUTHAKKU SS",
-      "location_text": "Melakuppam, Sanarpandai, G.C. Kuppam and Poottuthkku sourinding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Palayampatti",
-      "substation": "PALAYAMPATTY 33 KV",
-      "feeder": "PALAYAMPATTY 33 KV",
-      "location_text": "Palayampatti - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Pallikonda",
-      "substation": "PALLIKONDA 33/11 KV SS",
-      "feeder": "PALLIKONDA 33/11 KV SS",
-      "location_text": "Pallikonda,vettuvanam,Toll Gate,veppangal",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Pandalgudi",
-      "substation": "PANDALGUDI 33 KV",
-      "feeder": "PANDALGUDI 33 KV",
-      "location_text": "Pandalgudi - Sukilanatham, Vellaiyapuram, Sethurajapuram, Meenatchipuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Papanasam",
-      "substation": "110/11 KV PAPANASAM SS",
-      "feeder": "110/11 KV PAPANASAM SS",
-      "location_text": "Papanasam,kabisthalam",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Paravakkal",
-      "substation": "PARAVAKKAL 110/33-11 KV SS",
-      "feeder": "PARAVAKKAL 110/33-11 KV SS",
-      "location_text": "Paravakkal,Chinna Paravakkal, Sembedu, Pogalur, Chendathur, Karkoor,Pananthoppu,Thonnaparai,Rajakuppam, Govindapuram, Lingundram,Sarakuuppam ,Kilpatti, Melpatti",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Pennagaram",
-      "substation": "PENNAGARAM 110/33/11",
-      "feeder": "PENNAGARAM 110/33/11",
-      "location_text": "Pennagaram, Hogenakkal, Eriyur, Perumbalai, Chinnampalli, Papparapatti, Nagarai, Neruppur, B.Agaraharam, Thasampatti",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Periyapuliyampatti",
-      "substation": "PERIYAPULIAMPATTY",
-      "feeder": "PERIYAPULIAMPATTY",
-      "location_text": "Periyapuliampatti - Malaiarasan Koil, City Bazaar, Thirunagara, Gandhi maithanam, Pillaiyarkoil Parts, Seval kanmai and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Periyavallikulam",
-      "substation": "PERIAVALLIKULAM 33 KV",
-      "feeder": "PERIAVALLIKULAM 33 KV",
-      "location_text": "Periyavallikulam - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Pernambut",
-      "substation": "PERNAMBUT 110 KV",
-      "feeder": "PERNAMBUT 110 KV",
-      "location_text": "Pernambut town,Salapet, Kamaraj Nagar,Onnan Kuttai, Balur, Kothur, Puthur, Machambattu,Mathur, Tharaikkadu, M.G.R. Nagar, Kalinger Nagar,Onkuppam, Kothapalli, Erikutthi, Pallalakuppam,Chinnadamal Ch",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Pollachi",
-      "substation": "POLLACHI 110 KV",
-      "feeder": "POLLACHI 110 KV",
-      "location_text": "Pollachi Town, Vadugapalayam, Chinnampalayam, Unjavalampatti, Kanjampatti, Earipatti, Kottampatti, Puliyampatti, Aachipatti, Jothinagar, Sulasvaranpatti, Singanallur, Amparapalayam, Nallur, Jaminuthuk",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "SALAI",
-      "substation": "110/11 KV SALAI SS",
-      "feeder": "110/11 KV SALAI SS",
-      "location_text": "G.R Pet,Paranji,Kumnipet,Minnal and Salai Surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "SERKADU",
-      "substation": "33/11 KV UM SERKADU SS",
-      "feeder": "33/11 KV UM SERKADU SS",
-      "location_text": "Serkadu, Mittur, Kandipedu, Muttharasikuppam, Magimandalam, Vinnampalli, Melbodinatham, Ammavarpalli, Kaatoor, Odanthangal, Ullipudur, Thadhireddipalli and Serkadu surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "SIPCOT",
-      "substation": "110/11 KV SIPCOT SS",
-      "feeder": "110/11 KV SIPCOT SS",
-      "location_text": "Ranipet,BHEL,Agravaram,Vanambadi,Thandalam,Chetithangal and Sipcot surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Sattur",
-      "substation": "SATTUR 110 KV",
-      "feeder": "SATTUR 110 KV",
-      "location_text": "Sattur - Sattur Town, Padantahl, Venkatachalapuram, Othaiyal, O.Mettupatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Sevaganapally",
-      "substation": "110/11KV SEVAGANAPALLY",
-      "feeder": "110/11KV SEVAGANAPALLY",
-      "location_text": "Kagganur, Chokkrasanaplli, Sevaganapally, Chuhugaranapalli, TGP Layout, Parkuthi park.Kaganur, Chokkrasanapalli, Sevaganapally.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Sevalpatti",
-      "substation": "Sevalpatti 33/11KV SS",
-      "feeder": "Sevalpatti 33/11KV SS",
-      "location_text": "Sevalpatti - Appaiyanaickenpatti, Kuganpari, Ammaiyarpatti, Thulukkankurichi, Sakamalpuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Sivakasi",
-      "substation": "SIVAKASI 33 KV",
-      "feeder": "SIVAKASI 33 KV",
-      "location_text": "Sivakasi - Satchiyapuram, Reserve lion, Tholirpettai, EB Colony, Sithurajapuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Sivakasi",
-      "substation": "SIVAKASI ESI 110 KV SS",
-      "feeder": "SIVAKASI ESI 110 KV SS",
-      "location_text": "Sivakasi ESI - Anaiyur, Vilampatti, Housingboard, Kitchanaickenpatti, Ayyampatti, Orampatti, A.Thulukkapatti, Ramachandrapuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "THIRUVALAM",
-      "substation": "33/11 KV THIRUVALAM SS",
-      "feeder": "33/11 KV THIRUVALAM SS",
-      "location_text": "Thiruvalam, Sivananadha Nagar, R.K.Thangal, Kammarajapuram, Illayanallur,Thenpalli, Venkatapuram,Ramanathapuram,Kuppathamottur and Thiruvalam Surrounding area",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "TRICHY",
-      "substation": "THIRUVERUMBUR 110 /11 KV SS",
-      "feeder": "THIRUVERUMBUR 110 /11 KV SS",
-      "location_text": "ARIYAMANGALAM,KATTUR,SANGILIYANDAPURAM,KALKANDAR KOTTAI,MALAYAPPA NGR,VALLUVAR NGR,MILITRY CLY,MUTHUMANITOWN 1-12 CROSS.",
-      "work_type": "MONTHLY MAINTENANCE",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Tamilpadi",
-      "substation": "TAMILPADI 110 KV",
-      "feeder": "TAMILPADI 110 KV",
-      "location_text": "TamilPadi - Thiruchuli, Pacheri, Anaikulam, Valayanpatti, Iluppaiyoor, Panaiyur and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Thirunageswaram",
-      "substation": "110/33-11 KV THIRUNAGESWARAM SS",
-      "feeder": "110/33-11 KV THIRUNAGESWARAM SS",
-      "location_text": "Thirunageswaram,Thiruneelakudi",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Thiruppanadhal",
-      "substation": "THIRUPPANANDHAL 110 KV",
-      "feeder": "THIRUPPANANDHAL 110 KV",
-      "location_text": "Thiruppanadhal,Cholapuram",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Thiruppurambiyam",
-      "substation": "THIRUPPURAMBIAM",
-      "feeder": "THIRUPPURAMBIAM",
-      "location_text": "Thiruppurambiyam,Swamimalai",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Thiruvengadu",
-      "substation": "THIRUVENGADU 110/11 KV",
-      "feeder": "THIRUVENGADU 110/11 KV",
-      "location_text": "Thiruvengadu,Nangoor,Thirunagari,Manickramam,Melaiyur,CWSS,Industrial,Kathiruppu",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Thulukkapatti",
-      "substation": "THULUKKAPATTI GRID SS",
-      "feeder": "THULUKKAPATTI GRID SS",
-      "location_text": "Thulukkapatti - RR Nagar, Mukku road, Malaipatti, Kottur, Ammapatti, Sankaralingapuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Upparapally",
-      "substation": "UPPARAPALLY 33",
-      "feeder": "UPPARAPALLY 33",
-      "location_text": "Upparapally,Meenur, Moongapattu, Thattaparai,Ransamudiram, Agaravaram, Perumpadi, Ganapathi Nagar,Semapalli, Jittapalli, Kottaramadugu,Mordhana,,Kottaramadugu",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Uthangarai",
-      "substation": "UTHANGARAI 110/33 KV SS",
-      "feeder": "UTHANGARAI 110/33 KV SS",
-      "location_text": "Uthangarai, Kondampatty, Chennappanaiyakanoor, Kallur, Mottupatty, Kommampattu, Upparapatty, Samalpatty, Karapattu, Keelkuppam, Moongileri, Perumalkuppam, Venkatathampatty, Mittapally, Marampatti, Kad",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Velayuthapuram",
-      "substation": "VELAYUTHAPURAM 110/33 KV SS",
-      "feeder": "VELAYUTHAPURAM 110/33 KV SS",
-      "location_text": "Velayuthapuram - Parameswari Mill, Vemboor and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Vembakottai",
-      "substation": "VEMBAKKOTAI",
-      "feeder": "VEMBAKKOTAI",
-      "location_text": "Vembakottai - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Vembakottai",
-      "substation": "VEMBAKKOTAI 33 KV",
-      "feeder": "VEMBAKKOTAI 33 KV",
-      "location_text": "Vembakottai 33KV - Surarpatti, Kottaipatti, Salvarpatti, K.Madathupatti, Sankarapandiapuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Virudhunagar",
-      "substation": "VIRUDHUNAGAR 110 KV",
-      "feeder": "VIRUDHUNAGAR 110 KV",
-      "location_text": "Virudhunagar - Lakshmi Nagar, NGO Nagar, Karuppasamy Nagar, Kullursanthai, Pavali, Amathur, Chatrareddiyapatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "WALAJA",
-      "substation": "33/11 KV UM WALAJA",
-      "feeder": "33/11 KV UM WALAJA",
-      "location_text": "Walaja Town, Vannivedu, Kadapanthangal and Walaj Surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "Zuzuvadi",
-      "substation": "ZUZUVADI 110/11",
-      "feeder": "ZUZUVADI 110/11",
-      "location_text": "Zuzuvadi, Mookandapally, Begepally, Pedarapally, Dharga, Chinna Elasagiri, Sipcot, Hosuing colony, Arasanatty, Sidco Phase-I, Surya Nagar, Barathi Nagar, M.G.R Nagar, Kamraj Nagar, Ezhil Nagar, Rajesh",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "karur",
-      "substation": "VEPPAMPALAYAM",
-      "feeder": "VEPPAMPALAYAM",
-      "location_text": "sanjai nagar, velusamy puram, arikaranpalayam, kothur, vadivel nagar,Govindampalayam, Andankoil, Viswanathapuri, Mochakottampalayam, chatram, pavithram",
-      "work_type": "substation maintennace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-05",
-      "town": "vaigaidam",
-      "substation": "VAIGAI DAM 110 KV",
-      "feeder": "VAIGAI DAM 110 KV",
-      "location_text": "Vaigai dam, Jayamangalam, Jumpuliputhur, Kullapuram and its Surrounding areas",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-07",
-      "town": "Angalakurichi",
-      "substation": "DEVANURPUDUR 110/22 KV SS",
-      "feeder": "DEVANURPUDUR 110/22 KV SS",
-      "location_text": "Devanurpudur,sellampalayam,karattur,ravanapuram,aandyur,pandiyankaradu,earisanampatti,vallakundapuran,S.nallur,arthanaripalayam,pungamuthur,valayapalayam,deepalapatty",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-07",
-      "town": "Coimbatore",
-      "substation": "MG PUDUR 110/11 KV SS",
-      "feeder": "MG PUDUR 110/11 KV SS",
-      "location_text": "Part of Sulur,Industrial area,Part of Neelambur,Lakshmi Nagar,Kulathur",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-07",
-      "town": "Pudukkottai",
-      "substation": "AVANATHANKKOTTAI 33 KV",
-      "feeder": "AVANATHANKKOTTAI 33 KV",
-      "location_text": "Avanathankkottai entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-07",
-      "town": "Pudukkottai",
-      "substation": "KEERAMANGALAM",
-      "feeder": "KEERAMANGALAM",
-      "location_text": "Keeramangalam entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "A.Thulukkapatti",
-      "substation": "A.Thulukapatty 33/11Kv",
-      "feeder": "A.Thulukapatty 33/11Kv",
-      "location_text": "A.Thulukapatti - and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Ambur",
-      "substation": "AMBUR 110 /11 KV",
-      "feeder": "AMBUR 110 /11 KV",
-      "location_text": "Ambur Reddythoppu, Bethlegam, Jalal garden,MC road,Oomer road, Nethaji road, Neelikollai St., Karim road, Broad bazar, Flower bazar, OV road,SK road,Krishna puram,Tharvazhi I, II,III, KM Nagar, Natar",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Bhavani Barrage",
-      "substation": "BHAVANI BARRAGE 110/22 KV SS",
-      "feeder": "BHAVANI BARRAGE 110/22 KV SS",
-      "location_text": "Thekkampatty,NanjayagoundaPudurSukkuKappiKadai,Samayapuram,BathirakaliammanKovil,Nellithurai,Kendapalayam,Dotadhasanur,.ramaiyagoundanpudur,uppupallam",
-      "work_type": "To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work.",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Bommidi",
-      "substation": "BOMMIDI 110/33-11 KV SS",
-      "feeder": "BOMMIDI 110/33-11 KV SS",
-      "location_text": "Bommidi, Sorakkapatti, Bandrasettipatti, Vathalmalai, Thalanatham, thippirittihally, Vsikandanoor, VETLAPATTI, Achampatti",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Devarayapuram",
-      "substation": "DEVARAYAPURAM 110/11 KV",
-      "feeder": "DEVARAYAPURAM 110/11 KV",
-      "location_text": "1.Devarayapuram 2.Boluvampatty 3.Viraliyur 4.Narasipuram 5.J.N.Palayam 6.Kaliannanpudur 7.Puthur 8.Thennamanallur 9.Kondayampalayam 10.Thendral Nagar",
-      "work_type": "1.To carry out maintenance of all 110KV & 22KV breaker and its accessories",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "ERYANGADU",
-      "substation": "ERIYANGADU 33/11 KV SS",
-      "feeder": "ERIYANGADU 33/11 KV SS",
-      "location_text": "Seduvalai, Vinjipuram, M.V. Palayam, Poigai, Poigaimottur Kazhanipakkam, and Eriyankadu surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "FORT ROUND",
-      "substation": "33/11 KV FORT ROUND (Indoor) SS",
-      "feeder": "33/11 KV FORT ROUND (Indoor) SS",
-      "location_text": "Officers Line, Old Town, Vasanthapuram, Salavenpet, Selvapuram, Kaspa, Vellore Bazzar and Fort Round surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Kadamalaigundu",
-      "substation": "KADAMALAIKUNDU 110 KV",
-      "feeder": "KADAMALAIKUNDU 110 KV",
-      "location_text": "Athangaraipatty, Varasanadu, Kumananthozhu, Arugeveli and its surrounding areas",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Kamatchipuram",
-      "substation": "KAMATCHIPURAM 110 KV",
-      "feeder": "KAMATCHIPURAM 110 KV",
-      "location_text": "Duraisamypuram, Appipatty, Thenpalani, Seelayampatty and its surrounding areas",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Madayapet",
-      "substation": "MADAYAPET 33/11KV SS",
-      "feeder": "MADAYAPET 33/11KV SS",
-      "location_text": "Madayapet,Katharikuppam,GS Kuppam,Kattu kollai,Moolanoor,Peejamandhai,Kootavoor, Umayampet,,Thalamedu,Melarasampet,Threetham,Mulvadi,",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Madhampatty SS",
-      "substation": "MADAMPATTI 110/33-22KV",
-      "feeder": "MADAMPATTI 110/33-22KV",
-      "location_text": "1.Madhampatty 2.Alandurai 3.Kuppanur 4.Karadimadai 5.Poondy 6.Semmedu 7.Theethipalayam 8.Perur 9.Goundanur 10.Kalampalayam 11.Perurchettipalayam",
-      "work_type": "1. To carry out maintenance works of all SS equipments and it accessories. 2.To carry out tree cutting work, low sagging of lines rectification",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Marudhur SS",
-      "substation": "MARUDUR",
-      "feeder": "MARUDUR",
-      "location_text": "Tholampalayam,Velliyangadu,Siliyur,Dhayanur,Marudhur,Senniveerampalayam,Karamadai,Chikarampalaaym,Karichipalayam,Kannarpalayam,Kalatiyur,Pojanganur,M.G.Pudur",
-      "work_type": "To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work.",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Mekkirimangalam",
-      "substation": "Mekkirimangalam 33/11KV",
-      "feeder": "Mekkirimangalam 33/11KV",
-      "location_text": "Peravur,Keelaveli,Thiruvalangadu",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Metro",
-      "substation": "KAVUNDAMPALAYAM",
-      "feeder": "KAVUNDAMPALAYAM",
-      "location_text": "24 Hours Water Supply Athigadavu Schme, Housing Board, AR Nagar, Thamami Nagar, Driver Colony, Samundeswari Nagar, Suguna Nagar, Union Road, Ashok Nagar, .Murugan Nagar, Bharathi Nagar",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Minnagar",
-      "substation": "Minnagar 110/33-11 KV",
-      "feeder": "Minnagar 110/33-11 KV",
-      "location_text": "Sanachandiram, Onnalvadi, Sanamavu, Thorapally, Karapaly, Kollapally, Thiruchipally, Old Temple Hudco, Alasanatham, Periyar Nagar, Barathithasan Nagar, Kumaran Nagar, Valluvar Nagar, New Bus Stand, Ka",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Nidur",
-      "substation": "NIDUR 110/33/11 KV",
-      "feeder": "NIDUR 110/33/11 KV",
-      "location_text": "Kanganampudur,Aruvapadi,Mozhaiyur,,Nidur,Manalur",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Odugathur",
-      "substation": "ODUGATHUR 110 KV SS",
-      "feeder": "ODUGATHUR 110 KV SS",
-      "location_text": "Odugathur, Madayapet",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Odugathur",
-      "substation": "ODUGATHUR 33 KV",
-      "feeder": "ODUGATHUR 33 KV",
-      "location_text": "Odugathur,Serpadi,Kuppambattu,R.N kuppam,Melpattipattu,Asanampattu,Kollakottai,Kallaparai,G.Rpslsysm,Maratipalaym.Arjathi,Palapadi,Pinnathurai,Kilkothur, M.K malai,Nemanthapuram,Athikuppam,Otteripalay",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Orathanadu 11kv only",
-      "substation": "ORATHANADU 110 KV",
-      "feeder": "ORATHANADU 110 KV",
-      "location_text": "Orathanadu 11kv ratio only",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Palaiyur",
-      "substation": "PALAIYUR 110/11 KV",
-      "feeder": "PALAIYUR 110/11 KV",
-      "location_text": "Kuttalam GasPlant,Therazhandur,Vadamattam,Manthai,Palaiyur,B&GSolar,CWSS Mekkirimangalam",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Periyanaickenpalayam SS",
-      "substation": "PERIYANAICKENPALAYAM 110/22 KV",
-      "feeder": "PERIYANAICKENPALAYAM 110/22 KV",
-      "location_text": "Periyanaickenpalayam,Naickenpalayam,Kovanur,GudalurGoundampalayam,Jothipuram,PressColony,Veerapandi,Sengalipalayam,Poochiyur,Samanaickenpalayam,Athipalayam,Govindhanaickenpalayam,Maniyakarapalayam,Pal",
-      "work_type": "1.To carry out maintenance of all 110KV & 22KV breaker and its accessories 2.To carry out maintenance works of 110kV incoming switches, earth pit bolt & nuts tightness checking &Tree cutting work in",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Poonchoalai",
-      "substation": "POONCHOLAI 33/11 KV SS",
-      "feeder": "POONCHOLAI 33/11 KV SS",
-      "location_text": "Pooncholai,Kallurrajapalayam, Kuchipalayam, Mahamadapuram, Ellappanpatti, Bodipattai, Agaram,Chenrayankotti, Pitchanatham, Ongapadi, Varadalampattu, Kezhikothur,Andikottai, DC.kuppam, Karadikudi, Raja",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "MATHUR 110 KV",
-      "feeder": "MATHUR 110 KV",
-      "location_text": "Mathur entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "VIRALIMALAI 33 KV",
-      "feeder": "VIRALIMALAI 33 KV",
-      "location_text": "Viralimalai entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "PUDUKKOTTAI 110/22 KV",
-      "feeder": "PUDUKKOTTAI 110/22 KV",
-      "location_text": "Pudukkottai Entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "KONNAIYUR 110/33-11 KV",
-      "feeder": "KONNAIYUR 110/33-11 KV",
-      "location_text": "Konnaiyur entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "MELATHANIYAM 33 KV",
-      "feeder": "MELATHANIYAM 33 KV",
-      "location_text": "Melathaniyam entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "33/11KV NAGARAPATTY SS",
-      "feeder": "33/11KV NAGARAPATTY SS",
-      "location_text": "Nagarapatty entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "KULATHUR(AMMA CHATIRAM) 110/22-11 KV SS",
-      "feeder": "KULATHUR(AMMA CHATIRAM) 110/22-11 KV SS",
-      "location_text": "Kulathur entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "PAKKUDY 110/33/11 KV SS",
-      "feeder": "PAKKUDY 110/33/11 KV SS",
-      "location_text": "Pakkudy Entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Pudukkottai",
-      "substation": "ILUPPUR 33/11 KV",
-      "feeder": "ILUPPUR 33/11 KV",
-      "location_text": "Illupur Entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "S.Kodikulam",
-      "substation": "S.Kodikulam 33/11KV",
-      "feeder": "S.Kodikulam 33/11KV",
-      "location_text": "S.Kodikulam and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Sipcot Phase-II",
-      "substation": "SIPCOT -II PHASE 110/22",
-      "feeder": "SIPCOT -II PHASE 110/22",
-      "location_text": "Sipcot phase -2, Bathalapally, Kumudhepally, Wellfit road",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Sipcot Pochampally",
-      "substation": "SIPCOT POCHAMPALLY 110/33-11 KV SS",
-      "feeder": "SIPCOT POCHAMPALLY 110/33-11 KV SS",
-      "location_text": "OLA, Parandapalli, Kallavi, Anandur, Thiruvanapatty, Girigepally, Kattupatty, Vedapatty, Chandirapatty, Panamarathupatty, Veerachikuppam, Soolakarai, Olapatty",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Somalapuram",
-      "substation": "SOMALAPURAM",
-      "feeder": "SOMALAPURAM",
-      "location_text": "Somalapuram, Veerakoil,M.C.road,Tower road,Kannigapuram,Govindapuram,Kadherpet, A-Kaspa, B-Kaspa, Poonthottam, Mu.Ka.Kollai, TNHB,Wathimanai, Mottukollai,Jalalpet, Maligaithoppu, Sivarajiyapuram, Kom",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Srivilliputhur",
-      "substation": "SRIVILLIPUTHUR 110",
-      "feeder": "SRIVILLIPUTHUR 110",
-      "location_text": "Srivilliputhur - Srivilliputhur area, Chithalamputhur, Kuttathatti, Venkadeshvarapuram and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "THORAPADI",
-      "substation": "THORAPADI 110/11 KV",
-      "feeder": "THORAPADI 110/11 KV",
-      "location_text": "Bagayam,Otteri,Chitteri,Ariyur,Officers line,Tolgate,Virupatchipuram,Sankaranpalayam, Sainathapuram and Thorapadi surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Thanjavur URBAN",
-      "substation": "THANJAVUR URBAN 110KV SS",
-      "feeder": "THANJAVUR URBAN 110KV SS",
-      "location_text": "Thanjavur,New houshingunit,Arulananda nagar,Yagappa nagar,kulanthai easukovil area.",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Udayendiram",
-      "substation": "UDAYENDIRAM",
-      "feeder": "UDAYENDIRAM",
-      "location_text": "Udayeniram,Venkatapuram, C.V.Pattarai, Mettupalayam, Jaffrabad,Gollakuppam, Elayanagaram, Melkuppam, Eachambattu,Madhananchery, Thumberi,Alingikullam,Katcharoad",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "VELLORE",
-      "substation": "110/33-11 KV VELLORE SS",
-      "feeder": "110/33-11 KV VELLORE SS",
-      "location_text": "Thottapalayam,Shenbakkam,Eriyangadu,Virnjipuram,Katpadi Road,New bus stand,Kaspa,Konavattam,Pogai,Sethuvalai,Bazzer,Gandhi road and Vellore surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Vadagathipatty",
-      "substation": "VADAKATHIPATTY 110 KV",
-      "feeder": "VADAKATHIPATTY 110 KV",
-      "location_text": "Vadagathipatty,Goodanagaram , Melalathur,alampattarai,olakasi,Valathur,ulli,cheklipalayam,kizhpatti,Madhanur,jamin,devikapuram, vengli,Pallikonda ,Kattupidi,Koothapakkam,erikarai .k.kkottai,agaram,Aga",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Veerapandi",
-      "substation": "VEERAPANDY",
-      "feeder": "VEERAPANDY",
-      "location_text": "Dombucherry, Veerapandi, vayalpatty, PC.Patty and its surrounding areas",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Vinnamangalam",
-      "substation": "VINNAMANGALAM 110 KV",
-      "feeder": "VINNAMANGALAM 110 KV",
-      "location_text": "Vinnamangalam ,Alanguppam, Periyankuppam,Nacharkuppam,Rangapuram,kaliganpuram,Kammiyambattu,Arangaldurugam,Karumbur, Modhakaplli, Kadavalam,Vadakarai, MS Kuppam, Thennambuttu, Karapattu,Pappanappali,",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Voimedu",
-      "substation": "VOIMEDU 110/33/11KV",
-      "feeder": "VOIMEDU 110/33/11KV",
-      "location_text": "Alangadu,Kariyapattinam,Ayakaranpulam",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "Watrap",
-      "substation": "WATRAP 110",
-      "feeder": "WATRAP 110",
-      "location_text": "Watrap - Pilavakkal anai, Khansapuram, Koomapatti, S.Kodikulam, Mathur, W.Puthupatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "karur",
-      "substation": "CHINNAPANAIYUR",
-      "feeder": "CHINNAPANAIYUR",
-      "location_text": "chinnapanaiyur and sourrounding areas",
-      "work_type": "substation maintennace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "uddanapalli",
-      "substation": "UDDANAPALLY",
-      "feeder": "UDDANAPALLY",
-      "location_text": "Parandur, Nagondapally, Gopanapally,Goolisandhiram,Mudhukanapalli, Chettipally,Maasinayakkanapally, Uddanapally, Agaram, Dhyanadhurgam, Nagamangalam, Nallaralapally, Beerjepally,Ullukurukkai,Bodisipal",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-08",
-      "town": "vadapudupet",
-      "substation": "VADAPUDUPET 33 KV",
-      "feeder": "VADAPUDUPET 33 KV",
-      "location_text": "Vadapudupet Sugar Mill",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Appanaickenpatti",
-      "substation": "SIVAKASI - Appainaickenpatti SS",
-      "feeder": "SIVAKASI - Appainaickenpatti SS",
-      "location_text": "Appainaickenpatti - Siruvarkulam, Veerarpatti, Puthupatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Coimbatore",
-      "substation": "DEVANAMPALAYAM 110 KV SS",
-      "feeder": "DEVANAMPALAYAM 110 KV SS",
-      "location_text": "Vaguthampalayam,Devanampalayam,Part of Chetipudur,Part of Kapalankarai,Emmegoundanpalayam,Cheripalayam,Andipalayam",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Coimbatore",
-      "substation": "MILL KOVILPALAYAM",
-      "feeder": "MILL KOVILPALAYAM",
-      "location_text": "Senguttupalayam,N.G.Pudur,Perumpathi,Mullupadi,Vadakkipalayam",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Madhampalayam SS",
-      "substation": "MADHDHAMPALAYAM",
-      "feeder": "MADHDHAMPALAYAM",
-      "location_text": "Bethapuram,Thannerpanthal,Kottaipirivu,Onnipalayamroad,Arivoli Nagar,Chinnamaddampalayam,Maddampalayam,Selvapuram,Shanthimedu,Bharathi Nagar,SamanaickenpalayamRoad,Kannarpalayam Road",
-      "work_type": "1. Annual Testing by Spl. Maintenance. 2.To carry out maintenance works of all 110kV & 11kV breakers and it Accessories 3.Tree cutting works 4. To carry out Maintenance works identified in the fie",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Mampatty",
-      "substation": "MAMBATTY 110/33 KV SS",
-      "feeder": "MAMBATTY 110/33 KV SS",
-      "location_text": "Mampatty, Anumantheertham, Kailayapuram, Kaateari, sattayampatti, Santhirapuram, Keelmorappur, Ganapathipatti, Sekkampatti, Keeraipatti",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Nallamanaickenpatti",
-      "substation": "NALLAMANAICKENPATTI 110KV",
-      "feeder": "NALLAMANAICKENPATTI 110KV",
-      "location_text": "Nallamanaickenpatti - Solapuram, Thesikapuram, Avaranthai, Kilavikulam, Sankaralingapuram, Mudhukudi and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Nenmeni",
-      "substation": "Nenmeni 33/11KV SS",
-      "feeder": "Nenmeni 33/11KV SS",
-      "location_text": "Nenmeni - Irukankudi, Kosukundu, N.Mettupatti and its surrounding areas",
-      "work_type": "Substation Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Pudukkottai",
-      "substation": "ALIYANILAI 110 KV",
-      "feeder": "ALIYANILAI 110 KV",
-      "location_text": "Aliyanilai entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Pudukkottai",
-      "substation": "ARIMALAM 33/11 KV SS",
-      "feeder": "ARIMALAM 33/11 KV SS",
-      "location_text": "Arimalam entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Pudukkottai",
-      "substation": "Thallampatty (VADAKATTUPATTY) 33/11KV SS",
-      "feeder": "Thallampatty (VADAKATTUPATTY) 33/11KV SS",
-      "location_text": "Thallampatty entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Pudukkottai",
-      "substation": "ARANTHANGI Urban 33/11KV SS",
-      "feeder": "ARANTHANGI Urban 33/11KV SS",
-      "location_text": "Aranthangi entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Pudukkottai",
-      "substation": "MARAMADAKKI 33/11 KV",
-      "feeder": "MARAMADAKKI 33/11 KV",
-      "location_text": "Maramadakki entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "SATHUMADURAI",
-      "substation": "110/11 KV SATHUMADURAI SS",
-      "feeder": "110/11 KV SATHUMADURAI SS",
-      "location_text": "Adukamparai,Thuthipet,Kulavimedu,Nelvai,Kaniyampadi,Periyapalayam,Chinnapalayam,Chozhavaram and Sathumadurai surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "Uranipuram 11kv only",
-      "substation": "110/33-11 KV URANIPURAM SS",
-      "feeder": "110/33-11 KV URANIPURAM SS",
-      "location_text": "Uranipuram,11 kv Ratio only",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "karur",
-      "substation": "MANMANGALAM 110/33-11 KV",
-      "feeder": "MANMANGALAM 110/33-11 KV",
-      "location_text": "Vengamedu, Vangapalayam, Vennaimalai, perichipalayam, Arasu Colony, Panjamadevi, Minnampally, Vangal, Manmagalam, N.Puthur, Kadampankuruchy, Vallipalayam, Vadugapatty.",
-      "work_type": "substation maintennace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "karur",
-      "substation": "Kuppuchipalayam 33/11",
-      "feeder": "Kuppuchipalayam 33/11",
-      "location_text": "vangal,Karupampalayam,Valliappampalayam,Kudukuduthanur,Kupuchipalayam,Kopampalayam,Thaneer Panthal palayam",
-      "work_type": "substation maintennace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "manimandapam",
-      "substation": "MANIMANDABAM",
-      "feeder": "MANIMANDABAM",
-      "location_text": "Thanjavur,Manimandabam,Arulanandanagar.manimandapam",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-09",
-      "town": "udumalpet",
-      "substation": "KOTTAMANGALAM 110/22 KV SS",
-      "feeder": "KOTTAMANGALAM 110/22 KV SS",
-      "location_text": "Kottamangalam,Ponnari,velliyampalayam,Ayampalayam,Kumarapalayam,Varatharajapuram,Murungampatti,Sungaramadaku,Gudimangalam .",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "AYAKARANPULAM",
-      "substation": "Ayyakkarapulam 33/11KV",
-      "feeder": "Ayyakkarapulam 33/11KV",
-      "location_text": "Karuppampulam,Ayyakkarapulam,Kovilkulam",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Kempatty",
-      "substation": "KEMPATTY 110/33-11",
-      "feeder": "KEMPATTY 110/33-11",
-      "location_text": "Kempatty, Belagondapally, Madhagondapaly, Poonapally, Muthur, Kappakkal, Uliveeranapally, Onnatty, Upparapally, Jaheerkodipally, Thaly Uppanoor, Gurubarapaly K.Agraharam, Kuppatty, D.Kothur, Nallasand",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Kovilpalayam SS",
-      "substation": "KOILPALAYAM",
-      "feeder": "KOILPALAYAM",
-      "location_text": "Sarkarsamakulam,Kovilpalayam,Kurumbapalayam,Mannikampalayam,Agrakara Samakulam,Kondaiyampalayam,Kunnathur,Kallipalayam,Mondikalipudur",
-      "work_type": "1.To carry out maintenance of all 110KV & 22KV breaker and its accessories",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Metro",
-      "substation": "PEELAMEDU 110 KV",
-      "feeder": "PEELAMEDU 110 KV",
-      "location_text": "Bharathi colony,Peelamedu pudhur,Sowripalayam,Nanjundapuram Road,Puliyakulam, Ganapathy Industrial Estate, Avarampalayam, Ramanathapuram, Kallimadi, Trichy Road(part), Meena Estate, Udayampalalayam",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Perambur",
-      "substation": "PERAMBUR 110/33/11 KV SS",
-      "feeder": "PERAMBUR 110/33/11 KV SS",
-      "location_text": "Perunchery,Sethur,Athur,Kadakkam",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Pollachi",
-      "substation": "Samathur 110/ 22 KV SS",
-      "feeder": "Samathur 110/ 22 KV SS",
-      "location_text": "Samathur,Aavalcinnampalayam,Thalavaipalayam,Palayur,Nachipalayam,Ponnapuram,Poochiyur,Bhillchinampalayam,Jaminkottampatti,Vadukapalayam,Kurinjari,Nambimuthur,Pathanaikanur,Sundakanpalayam",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Sogathur",
-      "substation": "SOGATHUR 110 KV SS",
-      "feeder": "SOGATHUR 110 KV SS",
-      "location_text": "Sogathur, Pidamaneri, Maanthoppu, V.Jettyhalli, Athgapadi, Peadarahalli, New colony, Indur, Kumarasami pettai, Sompatti, Neathaji by-pass Road",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Vaihteeswarankoil",
-      "substation": "VAITHEESWARAN KOIL110/33/11KV",
-      "feeder": "VAITHEESWARAN KOIL110/33/11KV",
-      "location_text": "Sirkali-I,II,Vaitheeswarankoil,Thirupungur,Athukudi,Waterworks,Punganore,RGCA,Arasur,Edamanal",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "Vedaranyam",
-      "substation": "VEDARANYAM 110/33-11KV",
-      "feeder": "VEDARANYAM 110/33-11KV",
-      "location_text": "Town,Kodiyakkarai,Thopputhurai,Marainganallur,Thethakudi,",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "edamanal",
-      "substation": "EDAMANAL 33/11KV",
-      "feeder": "EDAMANAL 33/11KV",
-      "location_text": "Koozhaiyar,Thittai,Thoduvai,Thirukarukavur,CWSS",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-10",
-      "town": "vettaikkaran iruppu",
-      "substation": "Vettaikkaran Irruppu 33/11KV",
-      "feeder": "Vettaikkaran Irruppu 33/11KV",
-      "location_text": "Thirupoondi,Naluvedhapathy,Kovilpathu,Industrial",
-      "work_type": "Maintanance",
-      "from_time": "09:00",
-      "to_time": "17:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "ANAIMALLUR",
-      "substation": "33/11 KV ANAIMALLUR SS",
-      "feeder": "33/11 KV ANAIMALLUR SS",
-      "location_text": "Kavanur, Punganur, Kuppam, Vandikal, Palamathi, Sambasivapuram, Venkatapuram, Naykanthoppu, Varagurputhur and Anaimallur Surrounding area.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "CHENNALERI",
-      "substation": "CHENNALERI 33/11 KV SS",
-      "feeder": "CHENNALERI 33/11 KV SS",
-      "location_text": "Arumbakkam, Kalavai, Adiparasakthi Engg. College,K.Velur, Parigilpattu, Mecheri, Kalavai X road, Karikanthangal and Chennaleri surrounding area",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Coimbatore",
-      "substation": "SOMANUR 110 KV",
-      "feeder": "SOMANUR 110 KV",
-      "location_text": "Krishnapuram,Semmandampalayam,Part of Kaniyur,Part of Somanur",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "DHAMARAIPAKKAM",
-      "substation": "33/11 KV DAMARAIPAKKAM SS",
-      "feeder": "33/11 KV DAMARAIPAKKAM SS",
-      "location_text": "Damaraipakkam, Valathur, Vanakampadi, Pallavarayankulam,Seiyathuvannan, Mazhaiyur, Palayam, Paradarami and Damaraipakkam Surrounding area",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "KALAVAI",
-      "substation": "KALAVAI 110/33-11KV SS",
-      "feeder": "KALAVAI 110/33-11KV SS",
-      "location_text": "Kalavai, Kalavai Pudhur, T.Pudhur, Nethapakkam, Chennasamuthiram, Melnelli, Manthangal, Pindithangal, Pinnathangal, Vellambi, Mazhaiyur, Kuttiyam, Allalacheri, Kaniyathangal, Arumbakkam, Mecheri, Nall",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "KILPALLIPET",
-      "substation": "110/11 KV KILPALLIPET SS",
-      "feeder": "110/11 KV KILPALLIPET SS",
-      "location_text": "Kannamangalam, Varugurpudhur, Ammapalayam, Vallam and Kilarasampet surrounding areas",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Metro",
-      "substation": "IRUGUR 110 KV",
-      "feeder": "IRUGUR 110 KV",
-      "location_text": "Irugur,Ondipudur,Odderpalayam,S.I.H.S Colony, Pallapalayam(One Region),Kannampalayam (One Region),Chinniampalayam, Venkitapuram, Thottipalayam, Goldwins 110/11KV Sulur:",
-      "work_type": "Maintenanace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "PUDUPADI",
-      "substation": "33/11 KV PUDUPADI SS",
-      "feeder": "33/11 KV PUDUPADI SS",
-      "location_text": "Pudupadi,Valavanur, Kadapanthangal, Mangadu,Chakkaramallur and Pudupadi Surrounding area",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Pudukkottai",
-      "substation": "KARAMBAKKUDY 110 KV",
-      "feeder": "KARAMBAKKUDY 110 KV",
-      "location_text": "Karambakudy entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Pudukkottai",
-      "substation": "REGUNATHAPURAM 33/11 KV UM SS",
-      "feeder": "REGUNATHAPURAM 33/11 KV UM SS",
-      "location_text": "Regunathapuram entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Pudukkottai",
-      "substation": "NEDUVASAL 33/11 KV UM SS",
-      "feeder": "NEDUVASAL 33/11 KV UM SS",
-      "location_text": "Neduvasal entire area",
-      "work_type": "Monthly Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "Somayampalayam",
-      "substation": "SOMAYAMPALAYAM 110/22-11 KV SS",
-      "feeder": "SOMAYAMPALAYAM 110/22-11 KV SS",
-      "location_text": "Yamuna Nagar,Kalappanaickenpalayam one Part, GCT Nagar, Luna Nagar, Kanuvai, Thadagam Road, Somayampalayam,Agarwal school Road, Cheran Industrial Part, K.N.G. Puthur, Vidhya Colony, Saj Garden, Teach",
-      "work_type": "1.To carry out maintenance works of all 110kV & 22kV breakers & its accessories 2. To carry out MRT & Spl. Mtce Testing works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "TIMIRI",
-      "substation": "110/33-11 KV TIMIRI SS",
-      "feeder": "110/33-11 KV TIMIRI SS",
-      "location_text": "Vilapakkam,Sathur,Anaimallur,Valayathur,Palayam,Kavanur and Thimiri surrounding areas.",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "VADASERI",
-      "substation": "VADASERI 110 KV",
-      "feeder": "VADASERI 110 KV",
-      "location_text": "Vadacheri,Thirumangalakottai.Keelakurichi.",
-      "work_type": "Monthly maintenance,",
-      "from_time": "09:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "udumalpet",
-      "substation": "POOLANKINAR 110 KV",
-      "feeder": "POOLANKINAR 110 KV",
-      "location_text": "Poolankinar,Anthiyur,Sadaiyapalayam,Paapanuuthu,Sundakanpalayam,Vaalavadi,Dhali,Rvallur,Kurichikottai,T.M.nagar,Ragalpavi,Modakupatti,Kanjampatti,Udakampalayam,Ponnalamanansolai,lachmipuram,",
-      "work_type": "Maintenance",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-11",
-      "town": "vannathiparai",
-      "substation": "VANNATHIPARAI 110 KV",
-      "feeder": "VANNATHIPARAI 110 KV",
-      "location_text": "Lower camp,manalar,K.K patty,Surulipatty,Narayenatheverpatti and surrounding Areas.",
-      "work_type": "Maintenance Works",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
     {
       "date": "2026-12-14",
       "town": "Coimbatore",
@@ -1824,6 +84,36 @@
     },
     {
       "date": "2026-12-15",
+      "town": "Dindigul West TK",
+      "substation": "ANGUNAGAR 110/22KV SS",
+      "feeder": "ANGUNAGAR 110/22KV SS",
+      "location_text": "Dinidgul Town ,Collectorate,Chennamanaickanpatti, SportsStadium, Boothipuram,Rajakkapatti, Angunagar, Nanthavanapatti, GTN college, RVS college",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "ESANAI",
+      "substation": "110/22KV ESANAI",
+      "feeder": "110/22KV ESANAI",
+      "location_text": "ANUKOOR,THIRUPPEYAR,S.PUDHUR,ALAMBADY",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "Gurubarapally",
+      "substation": "GURUBARAPALLY 230/110/33-11 KV SS",
+      "feeder": "GURUBARAPALLY 230/110/33-11 KV SS",
+      "location_text": "Kundharapally, Gurubarapally, Vinayagapuram, Kuppachiparai, Kakkanpuram, Gangasandhiram, Pichugondapethapally, Jeenur, Jinjupaly, Chinnakothur, Bathimadugu, Nallur, Theertham, Manavaranapally, Nachiku",
+      "work_type": "Maintenance work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-15",
       "town": "Jolarpet",
       "substation": "JOLARPET 33 KV SS",
       "feeder": "JOLARPET 33 KV SS",
@@ -1831,6 +121,16 @@
       "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "KRISHNAPURAM",
+      "substation": "KRISHNAPURAM 110/22 KV GRID SS",
+      "feeder": "KRISHNAPURAM 110/22 KV GRID SS",
+      "location_text": "THALUTHALAITHALUTHALAIThondamandurai",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-15",
@@ -1885,9 +185,9 @@
     {
       "date": "2026-12-15",
       "town": "Natrampalli",
-      "substation": "NATRAMPALLI 110/33 KV SS",
-      "feeder": "NATRAMPALLI 110/33 KV SS",
-      "location_text": "Natrampalli,Jolarpet,Patchur",
+      "substation": "NATRAMPALLY 33 KV",
+      "feeder": "NATRAMPALLY 33 KV",
+      "location_text": "Natrampally,Jayanthipuram, Nayanacheruvu,Tholagounder street,Adhiperamanoor, Jangalapuram, Kathari,Pudhupettai,vettapattu,Mallagunda",
       "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -1895,9 +195,9 @@
     {
       "date": "2026-12-15",
       "town": "Natrampalli",
-      "substation": "NATRAMPALLY 33 KV",
-      "feeder": "NATRAMPALLY 33 KV",
-      "location_text": "Natrampally,Jayanthipuram, Nayanacheruvu,Tholagounder street,Adhiperamanoor, Jangalapuram, Kathari,Pudhupettai,vettapattu,Mallagunda",
+      "substation": "NATRAMPALLI 110/33 KV SS",
+      "feeder": "NATRAMPALLI 110/33 KV SS",
+      "location_text": "Natrampalli,Jolarpet,Patchur",
       "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -1944,6 +244,26 @@
     },
     {
       "date": "2026-12-15",
+      "town": "Rayakottai",
+      "substation": "RAYAKOTTAI 110 KV SS",
+      "feeder": "RAYAKOTTAI 110 KV SS",
+      "location_text": "Rayakottai Town, Onnampatti, Echampatti, B.Agraharam, Lingampatty, Kadumanchur, Pudhupatty, Mugaloor, Koppakkarai, Devanampatty, Giddampatty, Pettampatty, Veppalambatty, Lakshmipuram, D.Palli, S.S.Hal",
+      "work_type": "Maintenance work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "SIRUVACHUR",
+      "substation": "SIRUVACHUR 110 KV",
+      "feeder": "SIRUVACHUR 110 KV",
+      "location_text": "DEERAN NAGAR,SENJERI,CHETTIKULAM,INDUSTRIAL,CHETTIKULAM WATERWORKS FEEDER",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-15",
       "town": "Thirumarugal",
       "substation": "Thirumarugal",
       "feeder": "Thirumarugal",
@@ -1954,6 +274,16 @@
     },
     {
       "date": "2026-12-15",
+      "town": "Thiruverkadu SS",
+      "substation": "THIRUVERKADU 110/33-11 KV SUB STATION",
+      "feeder": "THIRUVERKADU 110/33-11 KV SUB STATION",
+      "location_text": "Koladi, Paruthipattu,Velappanchavadi Madharvedu, Cooperative Nagar,Noombal Road Puliambedu ,P.H road, Veeraraghavapuram, Parivakkam, Mettupalayam,Oilcherry , Kaduvetti, Kuppusamy nagar , Kuppathumedu",
+      "work_type": "General Maintenance and MRT Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-15",
       "town": "Thittacherry",
       "substation": "Thittacherry 33/11 KV",
       "feeder": "Thittacherry 33/11 KV",
@@ -1961,6 +291,16 @@
       "work_type": "Maintanance",
       "from_time": "09:00",
       "to_time": "17:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "Vedasandur TK",
+      "substation": "NALLAMANARKOTTAI 110 KV SS",
+      "feeder": "NALLAMANARKOTTAI 110 KV SS",
+      "location_text": "HT SC DSRM",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
     },
     {
       "date": "2026-12-15",
@@ -1985,6 +325,16 @@
     {
       "date": "2026-12-15",
       "town": "karur",
+      "substation": "MALAIKOVILUR 110 KV",
+      "feeder": "MALAIKOVILUR 110 KV",
+      "location_text": "malaikovilur,chellipalayam,kanagapuri,kethampatty,kovilur,chinnakariyampatty,periyakariyampatty,senbaganam,varikapatty,madu reddipatty,moolapatty,nallakumaranpatty,nagamballi,K.Venkatapuram",
+      "work_type": "substation maintennace work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-15",
+      "town": "karur",
       "substation": "KAVALKARANPATTY 110 KV",
       "feeder": "KAVALKARANPATTY 110 KV",
       "location_text": "bommanaickanpatty,rajancolony,kavalkaranpatty,keelaveliyur,kalladai,melaveliyur,R.T.Malai,kulutheri,edyapatty,Pillur,Chinnapanaiyur,pathiripatty",
@@ -1993,12 +343,42 @@
       "to_time": "15:00"
     },
     {
-      "date": "2026-12-15",
-      "town": "karur",
-      "substation": "MALAIKOVILUR 110 KV",
-      "feeder": "MALAIKOVILUR 110 KV",
-      "location_text": "malaikovilur,chellipalayam,kanagapuri,kethampatty,kovilur,chinnakariyampatty,periyakariyampatty,senbaganam,varikapatty,madu reddipatty,moolapatty,nallakumaranpatty,nagamballi,K.Venkatapuram",
-      "work_type": "substation maintennace work",
+      "date": "2026-12-16",
+      "town": "AMBAPUR",
+      "substation": "AMBAPUR 33/11 KV SS",
+      "feeder": "AMBAPUR 33/11 KV SS",
+      "location_text": "VIKRAMANGALAM,GUNAMANGALAM,SUNDAKUDY,WATER WPOONJOALIORKSGUNAMANGALAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Adaiyur",
+      "substation": "ADAIYUR 110/22-11 KV SS",
+      "feeder": "ADAIYUR 110/22-11 KV SS",
+      "location_text": "Adaiyur,Pakkanadu,Kundathumedu,kalluralkadu,Kanniyampatty,Ottapatty,Irupalli,Oruvapatty, Chettimankuruchi",
+      "work_type": "Substation Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Ayyalur",
+      "substation": "AYYALUR 110/11KV SS",
+      "feeder": "AYYALUR 110/11KV SS",
+      "location_text": "Ayyalur,Kurumbapatty,Valavichettiapatty,Vadugapatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Batlagundu",
+      "substation": "BATLAGUNDU 110/22KV SS",
+      "feeder": "BATLAGUNDU 110/22KV SS",
+      "location_text": "Batlagudu town,Kottaipatty,Kamatchipuram,Kannimarkovilpatty,A.Vadipatty, Devathanapatty,Kattakamanpatti, Genguvarpatti, Goolathur,",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -2009,6 +389,16 @@
       "feeder": "110/22 KV K.G.CHAVADY",
       "location_text": "Chavadipudur,Navakkarai,Veerappanur,Kaliapuran",
       "work_type": "Maintenance work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Dindigul West TK",
+      "substation": "THAMARIPADI 110/33-22-11KV SS",
+      "feeder": "THAMARIPADI 110/33-22-11KV SS",
+      "location_text": "Tamaraipadi, velvarkottai,Seelapadi,Tripathi nagar, NS nagar,Selamandi, Vankioodaipatty",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -2045,9 +435,9 @@
     {
       "date": "2026-12-16",
       "town": "Metro",
-      "substation": "KALAPATTY 110 KV",
-      "feeder": "KALAPATTY 110 KV",
-      "location_text": "Kallapatty, ,Cheranma Nagar,Nehru Nagar,Sitra,,Valliampalayam, , K.R.Palayam, Villankurichi, Thanneerpandal,Peelamedu Industrial Estate,Sharp Nagar,Maheswari Nagar",
+      "substation": "VILLANKURIHI 33KV",
+      "feeder": "VILLANKURIHI 33KV",
+      "location_text": "TThaneerpandhal,Lakshmi nagar,Murugan nagar,Cheranma nagar,Kumudham nagar,Jeeva nagar, Sengaliapphaneerpandhal,Lakshmi nagar,Murugan nagar,Cheranma nagar,Kumudham nagar,Jeeva nagar, Sengaliappan nagar",
       "work_type": "Maintenanace work",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -2055,9 +445,9 @@
     {
       "date": "2026-12-16",
       "town": "Metro",
-      "substation": "VILLANKURIHI 33KV",
-      "feeder": "VILLANKURIHI 33KV",
-      "location_text": "TThaneerpandhal,Lakshmi nagar,Murugan nagar,Cheranma nagar,Kumudham nagar,Jeeva nagar, Sengaliapphaneerpandhal,Lakshmi nagar,Murugan nagar,Cheranma nagar,Kumudham nagar,Jeeva nagar, Sengaliappan nagar",
+      "substation": "KALAPATTY 110 KV",
+      "feeder": "KALAPATTY 110 KV",
+      "location_text": "Kallapatty, ,Cheranma Nagar,Nehru Nagar,Sitra,,Valliampalayam, , K.R.Palayam, Villankurichi, Thanneerpandal,Peelamedu Industrial Estate,Sharp Nagar,Maheswari Nagar",
       "work_type": "Maintenanace work",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -2074,11 +464,21 @@
     },
     {
       "date": "2026-12-16",
-      "town": "Pudukkottai",
-      "substation": "ADHANAKOTTAI 110 KV",
-      "feeder": "ADHANAKOTTAI 110 KV",
-      "location_text": "Adhanakkottai entire area",
-      "work_type": "Monthly Maintenance work",
+      "town": "NADUVALUR",
+      "substation": "NADUVALUR 33 KV",
+      "feeder": "NADUVALUR 33 KV",
+      "location_text": "SENDURAI,NADUVALUR,THELUR,KALLANKURICHI,COLLECTOR OFFICE",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Oddanchatram",
+      "substation": "ODDANCHATRAM 110/22KV SS",
+      "feeder": "ODDANCHATRAM 110/22KV SS",
+      "location_text": "Oddanchatram town,Markkampatty,Salaipudur,Puliyurnatham",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -2088,6 +488,16 @@
       "substation": "KUNNANDARKOIL 33 KV",
       "feeder": "KUNNANDARKOIL 33 KV",
       "location_text": "Kunnandarkoil entire area",
+      "work_type": "Monthly Maintenance work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-16",
+      "town": "Pudukkottai",
+      "substation": "ADHANAKOTTAI 110 KV",
+      "feeder": "ADHANAKOTTAI 110 KV",
+      "location_text": "Adhanakkottai entire area",
       "work_type": "Monthly Maintenance work",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -2184,6 +594,26 @@
     },
     {
       "date": "2026-12-17",
+      "town": "Dindigul East TK",
+      "substation": "DINDIGUL 110/22KV SS",
+      "feeder": "DINDIGUL 110/22KV SS",
+      "location_text": "Dinidgul Town ,sanarpatty, MM Kovilur, Seelapadi,Balakrishnapuram",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-17",
+      "town": "Dindigul West TK",
+      "substation": "REDDIAYARCHATRAM 110/22KV SS",
+      "feeder": "REDDIAYARCHATRAM 110/22KV SS",
+      "location_text": "Reddiarchatram.Semmadipatty,Palanganoothu",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-17",
       "town": "K.Vilakku",
       "substation": "Gandamanur Vilakku 110/22KV SS",
       "feeder": "Gandamanur Vilakku 110/22KV SS",
@@ -2244,6 +674,16 @@
     },
     {
       "date": "2026-12-17",
+      "town": "Kodaikanal Tk",
+      "substation": "KODAIKANAL 110/22KV SS",
+      "feeder": "KODAIKANAL 110/22KV SS",
+      "location_text": "Kodaikanal hill area",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-17",
       "town": "Kuthalam",
       "substation": "KUTTALAM 33/11KV",
       "feeder": "KUTTALAM 33/11KV",
@@ -2291,6 +731,26 @@
       "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-17",
+      "town": "Palani TK",
+      "substation": "THALAIYUTHU 110/22KV SS",
+      "feeder": "THALAIYUTHU 110/22KV SS",
+      "location_text": "CK pudur,Pappampatty,Bodupatty,Kolumbamkondan,Vayalur,Pushpathur,Saminathapuram, Bodupatty,Kolumbamkondan",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-17",
+      "town": "Perambalur",
+      "substation": "PERAMBALUR 230 KV SS",
+      "feeder": "PERAMBALUR 230 KV SS",
+      "location_text": "Aranarai,Rural,ELAMBALUR,Min nagar,Palakarai",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-17",
@@ -2494,6 +954,16 @@
     },
     {
       "date": "2026-12-18",
+      "town": "Dindigul East TK",
+      "substation": "SENGURICHI 110/33-22KV SS",
+      "feeder": "SENGURICHI 110/33-22KV SS",
+      "location_text": "Senguruchi,Rajakapatty,Thirumalaikeni,Kambiliampatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
       "town": "Eachankottai,Thuraiyur",
       "substation": "EACHANKOTTAI 110 KV",
       "feeder": "EACHANKOTTAI 110 KV",
@@ -2544,12 +1014,72 @@
     },
     {
       "date": "2026-12-18",
+      "town": "Natham TK",
+      "substation": "SENDURAI 33/11KV SS",
+      "feeder": "SENDURAI 33/11KV SS",
+      "location_text": "Sendurai,Kosuvakuruchi,Pillayarnatham,Kuppiliyapatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
+      "town": "Natham TK",
+      "substation": "SENDURAI 33/11KV SS",
+      "feeder": "SENDURAI 33/11KV SS",
+      "location_text": "Sendurai,Kosuvakuruchi,Pillayarnatham,Kuppiliyapatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
+      "town": "Palani TK",
+      "substation": "VAGARAI 110/22KV SS",
+      "feeder": "VAGARAI 110/22KV SS",
+      "location_text": "Thoppampatty,Appanuthu,Veppanvalsu",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
       "town": "Pattukottai",
       "substation": "PATTUKOTTAI 110/11 KV",
       "feeder": "PATTUKOTTAI 110/11 KV",
       "location_text": "Pattukottai,Aladikumulai.",
       "work_type": "Monthly maintenance,",
       "from_time": "09:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
+      "town": "Pudukurichy",
+      "substation": "PUDHUKURICHI 110/22 KV SS",
+      "feeder": "PUDHUKURICHI 110/22 KV SS",
+      "location_text": "KARAI FEEDER,IRUR FEEDER,AAVIN FEEDER,THIRUVILAKURICHI,THERANI",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-18",
+      "town": "Vedasandur TK",
+      "substation": "PALAYAM 110/11KV SS",
+      "feeder": "PALAYAM 110/11KV SS",
+      "location_text": "Palayam,Ramagiri, kallipatty,Aniapur,M.Kayathar,Gudalur area,Karukal area",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-18",
+      "town": "Vedasandur TK",
+      "substation": "ERIODU 110/33-11KV SS",
+      "feeder": "ERIODU 110/33-11KV SS",
+      "location_text": "Eriodu,Paganatham,Malwarpatty,Thottanampatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
       "to_time": "15:00"
     },
     {
@@ -2571,6 +1101,16 @@
       "work_type": "Maintenance work",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-19",
+      "town": "ARIYALUR",
+      "substation": "ARIYALUR 110/33-11 KV SS",
+      "feeder": "ARIYALUR 110/33-11 KV SS",
+      "location_text": "SENDURAI,NADUVALUR,THELUR,KALLANKURICHI,COLLECTOR OFFICE",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-19",
@@ -3034,16 +1574,6 @@
     },
     {
       "date": "2026-12-19",
-      "town": "Rayakottai",
-      "substation": "RAYAKOTTAI 110 KV SS",
-      "feeder": "RAYAKOTTAI 110 KV SS",
-      "location_text": "Rayakottai Town, Onnampatti, Echampatti, B.Agraharam, Lingampatty, Kadumanchur, Pudhupatty, Mugaloor, Koppakkarai, Devanampatty, Giddampatty, Pettampatty, Veppalambatty, Lakshmipuram, D.Palli, S.S.Hal",
-      "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
-    },
-    {
-      "date": "2026-12-19",
       "town": "SATHUVACHARI",
       "substation": "110/11 KV SATHUVACHARI SS",
       "feeder": "110/11 KV SATHUVACHARI SS",
@@ -3264,6 +1794,16 @@
     },
     {
       "date": "2026-12-21",
+      "town": "Ayyampalayam",
+      "substation": "AYYAMPALAYAM 110/22KV SS",
+      "feeder": "AYYAMPALAYAM 110/22KV SS",
+      "location_text": "Pattiveeranpatti , Gandhipuram, M.Vadipatti,Ayyampalayam, Devarappanpatti, sitheravu, perumparai, Sitharevu, kathrinaickenpatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-21",
       "town": "Coimbatore",
       "substation": "KADUVETTIPALAYAM 110 KV",
       "feeder": "KADUVETTIPALAYAM 110 KV",
@@ -3284,6 +1824,26 @@
     },
     {
       "date": "2026-12-21",
+      "town": "Dindigul East TK",
+      "substation": "KOSAVAPATTY 110/22-11KV SS",
+      "feeder": "KOSAVAPATTY 110/22-11KV SS",
+      "location_text": "Kosavapatty,Emmakalapuram,Ragalapuram,Koovanuthu",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-21",
+      "town": "KEELAPERAMBALUR",
+      "substation": "KEELPERAMBALUR 33 KV",
+      "feeder": "KEELPERAMBALUR 33 KV",
+      "location_text": "Keelaperambalur VAYALAPADI AGARAM SIGOOR",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-21",
       "town": "Madukkur,Thamarankottai",
       "substation": "MADUKKUR 110 KV",
       "feeder": "MADUKKUR 110 KV",
@@ -3299,6 +1859,36 @@
       "feeder": "PATTANAM 110/11 KV SS",
       "location_text": "Pattanam , Pattanam pudur , Kamban Nagar , Noyal Nagar , Sathyanarayana Puram , Pallapalayam EB Office, Karavali Salai , Nakamanaikan Palayam , Kaveri Nagar , Kamatchi Puram.",
       "work_type": "Maintenanace work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-21",
+      "town": "Natham TK",
+      "substation": "VALAYAPATTY 110/11KV SS",
+      "feeder": "VALAYAPATTY 110/11KV SS",
+      "location_text": "Lingavadi,vemparai",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-21",
+      "town": "THENOOR",
+      "substation": "110/33KV THENUR SS",
+      "feeder": "110/33KV THENUR SS",
+      "location_text": "KADURNAMANGUNAMKOVILPALAYAM PUDUVETTAIKUDI",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-21",
+      "town": "Vadamadurai",
+      "substation": "VADAMADURAI 110/11KV SS",
+      "feeder": "VADAMADURAI 110/11KV SS",
+      "location_text": "Vadamadurai town,Vellakommanpatty,uralipatty,seethapatty,Alagarnaikenpatty ,pilathu, Sikalipatty,Rediapatty,Moarpatty,Serppanpatty,Nagankalam",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -3344,6 +1934,16 @@
     },
     {
       "date": "2026-12-22",
+      "town": "Dindigul East TK",
+      "substation": "CHINNALUPPAI 33/11KV SS",
+      "feeder": "CHINNALUPPAI 33/11KV SS",
+      "location_text": "Kosavapatty,Emmakalapuram,Ragalapuram,Koovanuthu",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
       "town": "Mamsapuram",
       "substation": "MAMSAPURAM 33/11 KV SS",
       "feeder": "MAMSAPURAM 33/11 KV SS",
@@ -3361,6 +1961,16 @@
       "work_type": "Maintenanace work",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "POYYATHANALLUR",
+      "substation": "33/11KV POYYATHANALLUR",
+      "feeder": "33/11KV POYYATHANALLUR",
+      "location_text": "SALAIYAKURICHY,KADUGUR,RAYAMPURAM,THAMARAIKULAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-22",
@@ -3394,6 +2004,26 @@
     },
     {
       "date": "2026-12-22",
+      "town": "SENDURAI",
+      "substation": "SENDURAI 33 KV",
+      "feeder": "SENDURAI 33 KV",
+      "location_text": "SENDURAI,NADUVALUR,THELUR,KALLANKURICHI,COLLECTOR OFFICE",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "THELUR",
+      "substation": "THELUR",
+      "feeder": "THELUR",
+      "location_text": "PALAYAKUDY,THELUR,VILANKUDY,NAGAMANGALAM,PERIYATHIRUKONAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-22",
       "town": "Thogarapally",
       "substation": "Thogarapally 110/33KV",
       "feeder": "Thogarapally 110/33KV",
@@ -3409,6 +2039,56 @@
       "feeder": "THOTTIAPATTI",
       "location_text": "Thottiapatti - Muthulingapuram and its surrounding areas",
       "work_type": "Substation Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "UDAYARPALAYAM",
+      "substation": "UDAYARPALAYAM 33/ 11 KV SS",
+      "feeder": "UDAYARPALAYAM 33/ 11 KV SS",
+      "location_text": "MELUR,UDAYARPALAYAM,EDAIYAR,PARANAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "Vedasandur TK",
+      "substation": "KOVILUR 110/33-11KV SS",
+      "feeder": "KOVILUR 110/33-11KV SS",
+      "location_text": "Kosavapatty,Emmakalapuram,Ragalapuram,Koovanuthu",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "Vedasandur TK",
+      "substation": "CHATRAPATTY 33/11KV SS",
+      "feeder": "CHATRAPATTY 33/11KV SS",
+      "location_text": "Chatrapatty,Narasingapuram,Sanipatty,servaikaranpatty,poosaripatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "Vedasandur TK",
+      "substation": "VALLIPATTY 33/11KV SS",
+      "feeder": "VALLIPATTY 33/11KV SS",
+      "location_text": "Vallipatty,Kalwarpatty,Keitheyankottai",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-22",
+      "town": "Vedasandur TK",
+      "substation": "CHINNALUPPAI 33/11KV SS",
+      "feeder": "CHINNALUPPAI 33/11KV SS",
+      "location_text": "Guziliamparai",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -3654,6 +2334,26 @@
     },
     {
       "date": "2026-12-23",
+      "town": "Dindigul West TK",
+      "substation": "LAKSHMANANPATTY 110/33-22KV SS",
+      "feeder": "LAKSHMANANPATTY 110/33-22KV SS",
+      "location_text": "Sukkampatty,Lakshmanampatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-23",
+      "town": "KAIKALATHUR",
+      "substation": "110/22 KV KAIKALATHUR SS",
+      "feeder": "110/22 KV KAIKALATHUR SS",
+      "location_text": "AYYANARPALAYAMPERUNILA VELLUVADI",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-23",
       "town": "Metro",
       "substation": "MYLAMPATTY",
       "feeder": "MYLAMPATTY",
@@ -3669,6 +2369,16 @@
       "feeder": "Naranapuram33/11KV",
       "location_text": "Naranapuram - and its surrounding areas",
       "work_type": "Substation Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-23",
+      "town": "Oddanchatram TK",
+      "substation": "CHINNAKAMPATTY 110/22KV SS",
+      "feeder": "CHINNAKAMPATTY 110/22KV SS",
+      "location_text": "Javathupatty,Odaipatty,edayakottai,Duraiyur",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
@@ -3744,6 +2454,26 @@
     },
     {
       "date": "2026-12-23",
+      "town": "Vedasandur",
+      "substation": "VEDASANDUR 110/22 KV SS",
+      "feeder": "VEDASANDUR 110/22 KV SS",
+      "location_text": "Vedasandur,Senankottai,Sullerumbu,nadupatty,vellanampatty, ariyapoothampatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-23",
+      "town": "Vedasandur TK",
+      "substation": "RENGANATHAPURAM 110/22-11 KV SS",
+      "feeder": "RENGANATHAPURAM 110/22-11 KV SS",
+      "location_text": "Golarpatty,Devinaickenpatty, kalwarpatty,renganathapuram kasipalyam",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-23",
       "town": "karur",
       "substation": "110/33-11KV OTHAKADAI SS",
       "feeder": "110/33-11KV OTHAKADAI SS",
@@ -3761,6 +2491,26 @@
       "work_type": "substation maintennace work",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-24",
+      "town": "Andimadam",
+      "substation": "ANDIMADAM 110 KV",
+      "feeder": "ANDIMADAM 110 KV",
+      "location_text": "V.R.PETTAIAGARAMNAGAMBANTHAL",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-24",
+      "town": "Ayyur",
+      "substation": "AYYUR 33 KV",
+      "feeder": "AYYUR 33 KV",
+      "location_text": "KANGUZHI,KULATHUR,PUKKUZHI,VALLAM,AYYUR",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-24",
@@ -3794,10 +2544,50 @@
     },
     {
       "date": "2026-12-24",
+      "town": "Nilakottai TK",
+      "substation": "ELUVANAMPATTY 110/22KV SS",
+      "feeder": "ELUVANAMPATTY 110/22KV SS",
+      "location_text": "Ramanaickenpatty,Eluvanampatty,Manjalaru dam",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-24",
+      "town": "Periyakarukai",
+      "substation": "33/11KV PERIYAKARUKKAI SS",
+      "feeder": "33/11KV PERIYAKARUKKAI SS",
+      "location_text": "PERIYAKARUKKAICHINNATHUKURICHYMELAVALLAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
+    },
+    {
+      "date": "2026-12-24",
+      "town": "Vedasandur TK",
+      "substation": "MINUKKAMPATTY 110/22 KV SS",
+      "feeder": "MINUKKAMPATTY 110/22 KV SS",
+      "location_text": "Kuttam,Minnukkampatty",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-24",
       "town": "karur",
       "substation": "THALAPATTY",
       "feeder": "THALAPATTY",
       "location_text": "Thalapatty karur tex park, six road,SG Puthur,manalmedu,kakavadi,kullampatty,vaiyappampatty,attaiyamparapu,karuppampalayam,thumbivadi,pallapalayam,thathampalayam",
+      "work_type": "substation maintennace work",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-24",
+      "town": "karur",
+      "substation": "PULIYUR 110/33-11KV",
+      "feeder": "PULIYUR 110/33-11KV",
+      "location_text": "Puliyur,S.P.Puthur,Melapalayam,vadakupalayam,sanapiratty, S.Vellalapatty, Narkattiyur, Tholir pettai, R.N.Pettai, Manavasi, Salapatty, Balarajapuram, Uppidamangalam, Lakshmanampatty, Porani north",
       "work_type": "substation maintennace work",
       "from_time": "10:00",
       "to_time": "15:00"
@@ -3823,14 +2613,14 @@
       "to_time": "15:00"
     },
     {
-      "date": "2026-12-24",
-      "town": "karur",
-      "substation": "PULIYUR 110/33-11KV",
-      "feeder": "PULIYUR 110/33-11KV",
-      "location_text": "Puliyur,S.P.Puthur,Melapalayam,vadakupalayam,sanapiratty, S.Vellalapatty, Narkattiyur, Tholir pettai, R.N.Pettai, Manavasi, Salapatty, Balarajapuram, Uppidamangalam, Lakshmanampatty, Porani north",
-      "work_type": "substation maintennace work",
-      "from_time": "10:00",
-      "to_time": "15:00"
+      "date": "2026-12-28",
+      "town": "A.METTUR",
+      "substation": "A.METTUR 110/22 KV SS",
+      "feeder": "A.METTUR 110/22 KV SS",
+      "location_text": "PERIYASAMY KOVIL,POONJOALI,VEPPADY,KADAMPUR,VIJAYAPURAM",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-28",
@@ -3841,6 +2631,26 @@
       "work_type": "Maintenance work",
       "from_time": "10:00",
       "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-28",
+      "town": "Natham",
+      "substation": "NATHAM 110/11KV SS",
+      "feeder": "NATHAM 110/11KV SS",
+      "location_text": "Natham town,parali,Boodagudi,Ullupakudi",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-28",
+      "town": "Olaiyur",
+      "substation": "OLAIYUR (UM)",
+      "feeder": "OLAIYUR (UM)",
+      "location_text": "Periyathukurichy,Olaiyur,Vilududaiyan",
+      "work_type": "Maintenance work",
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-28",
@@ -3864,13 +2674,13 @@
     },
     {
       "date": "2026-12-29",
-      "town": "Gurubarapally",
-      "substation": "GURUBARAPALLY 230/110/33-11 KV SS",
-      "feeder": "GURUBARAPALLY 230/110/33-11 KV SS",
-      "location_text": "Kundharapally, Gurubarapally, Vinayagapuram, Kuppachiparai, Kakkanpuram, Gangasandhiram, Pichugondapethapally, Jeenur, Jinjupaly, Chinnakothur, Bathimadugu, Nallur, Theertham, Manavaranapally, Nachiku",
+      "town": "Elanthaikkulam",
+      "substation": "110/22KV ELANDAIKUDAM SS",
+      "feeder": "110/22KV ELANDAIKUDAM SS",
+      "location_text": "PUDUKOTTAI,ALAMBAKKAM,ANNIMANGALAM,VENGANUR",
       "work_type": "Maintenance work",
-      "from_time": "10:00",
-      "to_time": "15:00"
+      "from_time": "09:00",
+      "to_time": "14:00"
     },
     {
       "date": "2026-12-29",
@@ -3894,11 +2704,31 @@
     },
     {
       "date": "2026-12-29",
+      "town": "Nilakottai",
+      "substation": "NILAKOTTAI 110/22KV SS",
+      "feeder": "NILAKOTTAI 110/22KV SS",
+      "location_text": "Nilakottai town,Noothalapuram",
+      "work_type": "Maintenance",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-29",
       "town": "Paduvampally",
       "substation": "PADHUVAMPALLYSS 110/22KV",
       "feeder": "PADHUVAMPALLYSS 110/22KV",
       "location_text": "Paduvampally,Kanjapally,Kakapalayam,Chokampalayam",
       "work_type": "1. To carry out maintenance works of all 110kV & 22kV breakers and its accessories & Planned Maintenance Work.",
+      "from_time": "10:00",
+      "to_time": "15:00"
+    },
+    {
+      "date": "2026-12-29",
+      "town": "Palani TK",
+      "substation": "PALANI 110/22KV SS",
+      "feeder": "PALANI 110/22KV SS",
+      "location_text": "Palani towm,Manoor,Neikkarapatty,Adivaram,Ayakudi,Poolampatty",
+      "work_type": "Maintenance",
       "from_time": "10:00",
       "to_time": "15:00"
     },
